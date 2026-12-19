@@ -27,7 +27,7 @@ My research focuses on **AI Security**, with an interest in understanding and bu
 ## Contribution trail
 
 <p align="center">
-  <img src="assets/contribution-trail.svg" alt="An animated golden snake eating the actual GitHub contribution cells for the last year" width="980" />
+  <img src="assets/contribution-snake.svg" alt="An animated golden snake eating the actual GitHub contribution cells for the last year" width="980" />
 </p>
 
 <p align="center"><sub>Contribution animation powered by <a href="https://github.com/Platane/snk">Platane/snk</a>.</sub></p>

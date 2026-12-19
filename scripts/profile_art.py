@@ -493,7 +493,7 @@ def activity_card(total, snake_svg, snake_frame=None, preview=False):
         c.rect(14 + n * 1.6, 35.3, 1.2, 1.2, color)
     c.text(23, 35.3, "MORE", MUTED, .25)
     c.border()
-    c.save("contribution-trail")
+    c.save("contribution-snake")
 
 
 def main():
